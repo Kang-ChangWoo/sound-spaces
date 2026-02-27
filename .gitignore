@@ -1,9 +1,77 @@
-data
-data_
-*.egg-info
+# Data & large assets
+data/
+data_/
+dataset/
+sequence/
+test_ambisonic_output/
+soundsource/
+
+# 3D model & scene files
+*.ply
+*.glb
+*.obj
+*.navmesh
+*.house
+
+# Binary / serialized data
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.h5
+*.hdf5
+
+# Audio & media
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.flac
+
+# Images (large generated outputs)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.bmp
+*.tiff
+
+# Allow repo resource images
+!res/logo.png
+!res/singing.wav
+!res/soundspaces-demo.gif
+
+# ML model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Notebooks
 .ipynb_checkpoints/
-__pycache__
-logs/
-my_script
-.idea
+
+# IDE / editor
+.idea/
 .vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+logs/
+*.log
+my_script
